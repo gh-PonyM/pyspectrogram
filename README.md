@@ -11,3 +11,5 @@ Show colorized output for the music that is currently playing between 80 ad 500H
 Show the audio stream showing the intensity of an FFT between two frequencies (see code):
 
     pyspectrogram audio-frames
+
+Test
